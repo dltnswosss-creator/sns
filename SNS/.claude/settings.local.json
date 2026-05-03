@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const g = require\\('@google/generative-ai'\\); console.log\\(Object.keys\\(g\\)\\)\")",
+      "Bash(node -e \"const g = require\\('@google/generative-ai/server'\\); console.log\\('server:', Object.keys\\(g\\)\\)\")",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/@google/generative-ai/package.json'\\).version\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(node -e \"const m = require\\('pdf-parse'\\); console.log\\('type:', typeof m\\); console.log\\('keys:', Object.keys\\(m\\)\\); console.log\\('default type:', typeof m.default\\);\")",
+      "Bash(node -e \"const m = require\\('pdf-parse'\\); console.log\\('type:', typeof m\\);\")",
+      "Bash(node -e \"const c = require\\('@napi-rs/canvas'\\); console.log\\('ok', typeof c.createCanvas\\);\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\SOON\\OneDrive\\바탕 화면\\순재\\code\\SNS\\app\\api\\summarize"
+    ]
+  }
+}

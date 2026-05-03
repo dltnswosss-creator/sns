@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(start http://localhost:3000)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Edit",
+      "Write",
+      "Bash(taskkill /PID 20864 /F)",
+      "Bash(node -e ' *)",
+      "Bash(python -c \"import sys,json; lines=[json.loads\\(l\\) for l in sys.stdin if l.strip\\(\\)]; [print\\(l['timestamp'], l['source'], l['message'][:200]\\) for l in lines[-10:]]\")",
+      "PowerShell(Get-NetTCPConnection -LocalPort 3000 -State Listen -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Process -Name \"node\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Id 16780 -Force)",
+      "WebFetch(domain:console.groq.com)",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(node -e \"const sdk = require\\('@anthropic-ai/sdk'\\); console.log\\('version:', require\\('./node_modules/@anthropic-ai/sdk/package.json'\\).version\\); const c = new sdk.default\\({apiKey:'test'}\\); console.log\\('beta keys:', Object.keys\\(c.beta\\)\\);\")",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/@anthropic-ai/sdk/package.json'\\).version\\); const sdk = require\\('@anthropic-ai/sdk'\\); const c = new sdk.default\\({apiKey:'test'}\\); console.log\\('beta keys:', Object.keys\\(c.beta\\)\\);\")"
+    ]
+  }
+}
